@@ -1,0 +1,8 @@
+2025-07-29 13:40:04 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2413568\eclipse-workspace\javapraticeselenium\TutorialNinja\master.xml"
+2025-07-29 13:40:04 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2413568\eclipse-workspace\javapraticeselenium\TutorialNinja\master.xml
+
+2025-07-29 13:42:20 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2413568\eclipse-workspace\javapraticeselenium\TutorialNinja\master.xml"
+2025-07-29 13:42:21 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2413568\eclipse-workspace\javapraticeselenium\TutorialNinja\master.xml
+
